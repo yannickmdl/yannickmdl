@@ -59,7 +59,7 @@ Off-screen: handball, football and a lot of **Adler Mannheim**.
 
 <table align="center">
 <tr><td align="center" width="33%"><img src="icons/dhbw-companion.png" width="88" alt="DHBW Companion icon" /><br /><b>DHBW Companion</b><br /><sub>Study app: timetable, grades, Moodle, deadlines</sub></td><td align="center" width="33%"><img src="icons/vokabai.png" width="88" alt="VocabAI icon" /><br /><b>VocabAI</b><br /><sub>Vocabulary trainer with photo import and AI coach</sub></td><td align="center" width="33%"><img src="icons/jarvis.png" width="88" alt="Jarvis icon" /><br /><b>Jarvis</b><br /><sub>My own voice assistant on the Mac</sub></td></tr>
-<tr><td align="center" width="33%"><img src="icons/formula-hotlap.png" width="88" alt="Formula Hotlap AI icon" /><br /><b>Formula Hotlap AI</b><br /><sub>ML agent hunting the fastest lap in a friend's racing game</sub></td></tr>
+<tr><td align="center" width="33%"><img src="icons/formula-hotlap.png" width="88" alt="Formula Hotlap AI icon" /><br /><b>Formula Hotlap AI</b><br /><sub>ML agent hunting the fastest lap in a friend's racing game</sub></td><td align="center" width="33%"><img src="icons/sbf-lernen.png" width="88" alt="Boat License Trainer icon" /><br /><b>Boat License Trainer</b><br /><sub>Exam trainer for the German inland boat license (SBF)</sub></td></tr>
 </table>
 
 <h3 align="center">Money</h3>
