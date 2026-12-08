@@ -62,10 +62,10 @@ Off-screen: handball, football and a lot of **Adler Mannheim**.
 <tr><td align="center" width="33%"><img src="icons/formula-hotlap.png" width="88" alt="Formula Hotlap AI icon" /><br /><b>Formula Hotlap AI</b><br /><sub>ML agent hunting the fastest lap in a friend's racing game</sub></td><td align="center" width="33%"><img src="icons/sbf-lernen.png" width="88" alt="Boat License Trainer icon" /><br /><b>Boat License Trainer</b><br /><sub>Exam trainer for the German inland boat license (SBF)</sub></td></tr>
 </table>
 
-<h3 align="center">Money</h3>
+<h3 align="center">Everyday</h3>
 
 <table align="center">
-<tr><td align="center" width="33%"><img src="icons/stockradar.png" width="88" alt="Stock Radar icon" /><br /><b>Stock Radar</b><br /><sub>Stock screener and trade simulator</sub></td><td align="center" width="33%"><img src="icons/goldendeal.png" width="88" alt="GoldenDeal icon" /><br /><b>GoldenDeal</b><br /><sub>Finds the cheapest McDonald's for your order</sub></td></tr>
+<tr><td align="center" width="33%"><img src="icons/stockradar.png" width="88" alt="Stock Radar icon" /><br /><b>Stock Radar</b><br /><sub>Stock screener and trade simulator</sub></td><td align="center" width="33%"><img src="icons/goldendeal.png" width="88" alt="GoldenDeal icon" /><br /><b>GoldenDeal</b><br /><sub>Finds the cheapest McDonald's for your order</sub></td><td align="center" width="33%"><img src="icons/best-buddy.png" width="88" alt="Best Buddy icon" /><br /><b>Best Buddy</b><br /><sub>Family pet app with a live feeding log, built with a friend</sub></td></tr>
 </table>
 
 ---
