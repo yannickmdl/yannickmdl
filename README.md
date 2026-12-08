@@ -46,6 +46,8 @@ Off-screen: handball, football and a lot of **Adler Mannheim**.
 
 <table align="center">
 <tr><td align="center" width="33%"><img src="icons/adler-tippspiel.png" width="88" alt="Adler Prediction Game icon" /><br /><b>Adler Prediction Game</b><br /><sub>DEL hockey prediction game for my friends</sub></td><td align="center" width="33%"><img src="icons/waldhof-tippspiel.png" width="88" alt="Waldhof Prediction Game icon" /><br /><b>Waldhof Prediction Game</b><br /><sub>3. Liga football prediction game for SV Waldhof</sub></td><td align="center" width="33%"><img src="icons/tkf.png" width="88" alt="TKF Foosball League icon" /><br /><b>TKF Foosball League</b><br /><sub>Table football league with Elo ranking at the office</sub></td></tr>
+</table>
+<table align="center">
 <tr><td align="center" width="33%"><img src="icons/gym-rank.png" width="88" alt="Gym Rank icon" /><br /><b>Gym Rank</b><br /><sub>Training app with a ranking for my gym group</sub></td><td align="center" width="33%"><img src="icons/sportsfreunde.png" width="88" alt="Event Planner icon" /><br /><b>Event Planner</b><br /><sub>Finds a date the whole friend group has time for</sub></td><td align="center" width="33%"><img src="icons/eroberung.png" width="88" alt="Conquest icon" /><br /><b>Conquest</b><br /><sub>Online conquest board game to play with friends</sub></td></tr>
 </table>
 
@@ -59,6 +61,8 @@ Off-screen: handball, football and a lot of **Adler Mannheim**.
 
 <table align="center">
 <tr><td align="center" width="33%"><img src="icons/dhbw-companion.png" width="88" alt="DHBW Companion icon" /><br /><b>DHBW Companion</b><br /><sub>Study app: timetable, grades, Moodle, deadlines</sub></td><td align="center" width="33%"><img src="icons/vokabai.png" width="88" alt="VocabAI icon" /><br /><b>VocabAI</b><br /><sub>Vocabulary trainer with photo import and AI coach</sub></td><td align="center" width="33%"><img src="icons/jarvis.png" width="88" alt="Jarvis icon" /><br /><b>Jarvis</b><br /><sub>My own voice assistant on the Mac</sub></td></tr>
+</table>
+<table align="center">
 <tr><td align="center" width="33%"><img src="icons/formula-hotlap.png" width="88" alt="Formula Hotlap AI icon" /><br /><b>Formula Hotlap AI</b><br /><sub>ML agent hunting the fastest lap in a friend's racing game</sub></td><td align="center" width="33%"><img src="icons/sbf-lernen.png" width="88" alt="Boat License Trainer icon" /><br /><b>Boat License Trainer</b><br /><sub>Exam trainer for the German inland boat license (SBF)</sub></td></tr>
 </table>
 
